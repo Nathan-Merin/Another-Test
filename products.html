@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PERPETUAL COLLECTION - Products</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="products">
+<header class="shadow-sm">
+<nav class="max-w-7xl mx-auto flex items-center justify-between p-4">
+<div class="flex items-center space-x-4">
+<a href="index.html" class="font-semibold">PERPETUAL</a>
+</div>
+<ul class="hidden md:flex items-center space-x-6 text-sm">
+<li><a href="index.html">HOME</a></li>
+<li><a href="#">ABOUT</a></li>
+<li><a href="products.html">WATCH</a></li>
+</ul>
+<div class="flex items-center space-x-4">
+<a href="cart.html" class="relative inline-flex items-center px-4 py-2 rounded-full bg-gray-900 text-white">
+CART
+<span id="cart-count" class="ml-2 inline-flex items-center justify-center w-6 h-6 text-xs rounded-full bg-yellow-500 text-black" style="display:none">0</span>
+</a>
+</div>
+</nav>
+</header>
+
+
+<main class="py-16">
+<div class="max-w-7xl mx-auto px-6">
+<h1 class="text-3xl font-bold">Products</h1>
+
+
+<div class="mt-6 flex gap-4">
+<button onclick="filterWatches('Featured')" class="px-4 py-2 rounded-md bg-gray-800 text-white">Featured</button>
+<button onclick="filterWatches('Mens')" class="px-4 py-2 rounded-md border">Mens</button>
+<button onclick="filterWatches('Ladies')" class="px-4 py-2 rounded-md border">Ladies</button>
+<button onclick="filterWatches('Unisex')" class="px-4 py-2 rounded-md border">Unisex</button>
+</div>
+
+
+<div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mt-8"></div>
+</div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
